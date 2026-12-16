@@ -452,7 +452,6 @@ a.poster:hover{transform:translateY(-2px);box-shadow:0 0 0 1px var(--ink),0 9px 
       <a href="/#sessions">Info Sessions</a>
       <a href="/#fellowship">The Fellowship</a>
       <a href="/#why">Why Join</a>
-      <a href="/#sessions" data-rsvp>RSVP</a>
       <a href="/#company">Organizers</a>
     </nav>
     <a class="btn btn-rubric" id="bar-cta" href="/apply">Apply</a>
@@ -467,8 +466,7 @@ a.poster:hover{transform:translateY(-2px);box-shadow:0 0 0 1px var(--ink),0 9px 
         <h1 class="app-title" id="h-missing"><span class="cap">T</span>his page is missing</h1>
         <p class="app-lede">The link you followed doesn't lead to a page on this site. It may have a typo, or the page may have moved.</p>
         <div class="actions missing-actions">
-          <a class="btn btn-rubric" href="/#sessions">RSVP for an info session</a>
-          <a class="btn btn-ruled" href="/apply">Apply by Dec 15</a>
+          <a class="btn btn-rubric" href="/apply">Apply now</a>
         </div>
         <p class="back missing-home"><a href="/">Go to the Eos Fellowship home page</a></p>
       </div>
@@ -649,7 +647,7 @@ a.poster:hover{transform:translateY(-2px);box-shadow:0 0 0 1px var(--ink),0 9px 
     const email = String(form.elements.email.value || "").trim();
     document.getElementById("app-done-msg").textContent =
       `Thank you${first ? ", " + first : ""}. A copy of your application is on its way to ${email}. ` +
-      "We will review all applications and reach out in early 2027 if you are invited to interview.";
+      "We read applications as they come in and will reach out if you are invited to interview.";
     form.hidden = true;
     const done = document.getElementById("app-done");
     done.hidden = false;
