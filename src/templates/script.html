@@ -164,7 +164,7 @@
     const email = String(form.elements.email.value || "").trim();
     document.getElementById("app-done-msg").textContent =
       `Thank you${first ? ", " + first : ""}. A copy of your application is on its way to ${email}. ` +
-      "We will review all applications and reach out in early 2027 if you are invited to interview.";
+      "We read applications as they come in and will reach out if you are invited to interview.";
     form.hidden = true;
     const done = document.getElementById("app-done");
     done.hidden = false;
